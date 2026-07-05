@@ -9,5 +9,8 @@
 ---
 
 ### 📊 Моя активность на GitHub
-![Статистика GitHub](https://vercel.app)
-![Используемые языки](https://vercel.app)
+
+<p align="left">
+  <img src="https://vercel.app" alt="GitHub Stats" width="48%"/>
+  <img src="https://vercel.app" alt="Top Languages" width="48%"/>
+</p>
